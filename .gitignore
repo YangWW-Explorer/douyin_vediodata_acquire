@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+data/app.db
+logs/app.log
+ObsidianVault/
+.env
+.DS_Store
+._*

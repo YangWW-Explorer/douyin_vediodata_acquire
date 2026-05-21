@@ -1,0 +1,1 @@
+"""Douyin Content Review Assistant."""

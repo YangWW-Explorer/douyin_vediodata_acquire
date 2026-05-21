@@ -1,0 +1,22 @@
+app:
+  name: "Douyin Content Review Assistant"
+  timezone: "Asia/Shanghai"
+
+sync:
+  recent_days: 7
+  fetch_days: 30
+  retry_times: 3
+  retry_interval_seconds: 3
+
+account:
+  positioning: "成长类、效率类、AI工具类内容创作者"
+  target_audience: "想提升学习效率、表达能力、内容创作能力和副业变现能力的人"
+
+scheduler:
+  enabled: true
+  timezone: "Asia/Shanghai"
+  jobs:
+    daily_morning:
+      cron: "0 8 * * *"
+    daily_night:
+      cron: "30 23 * * *"

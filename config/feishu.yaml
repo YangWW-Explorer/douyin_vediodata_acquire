@@ -1,0 +1,13 @@
+app_id: ""
+app_secret: ""
+app_token: ""
+
+tables:
+  posts:
+    table_id: ""
+  metrics:
+    table_id: ""
+  ai_reviews:
+    table_id: ""
+  topics:
+    table_id: ""

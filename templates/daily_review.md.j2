@@ -1,0 +1,80 @@
+# {{ date }} 抖音数据复盘
+
+## 今日整体数据
+
+- 总播放：{{ total_views }}
+- 平均播放时长：{{ avg_play_duration }}
+- 平均完播率：{{ avg_completion_rate }}
+- 平均互动率：{{ avg_interaction_rate }}
+- 平均收藏率：{{ avg_collect_rate }}
+- 平均转粉率：{{ avg_follow_rate }}
+
+---
+
+## 表现最好的作品
+
+{% for post in best_posts %}
+### {{ post.title }}
+
+- 作品链接：{{ post.post_url }}
+- 内容类型：{{ post.content_type }}
+- 选题：{{ post.topic }}
+- 开头钩子：{{ post.hook }}
+- 播放量：{{ post.views }}
+- 封面点击率：{{ post.cover_click_rate }}
+- 平均播放时长：{{ post.avg_play_duration }}
+- 2s跳出率：{{ post.two_sec_bounce_rate }}
+- 5s完播率：{{ post.five_sec_completion_rate }}
+- 完播率：{{ post.completion_rate }}
+- 平均播放占比：{{ post.avg_play_ratio }}
+- 回看率：{{ post.rewatch_rate }}
+- 收藏率：{{ post.collect_rate }}
+- 转粉率：{{ post.follow_rate }}
+
+{% endfor %}
+
+---
+
+## 表现最差的作品
+
+{% for post in worst_posts %}
+### {{ post.title }}
+
+- 作品链接：{{ post.post_url }}
+- 内容类型：{{ post.content_type }}
+- 选题：{{ post.topic }}
+- 开头钩子：{{ post.hook }}
+- 播放量：{{ post.views }}
+- 封面点击率：{{ post.cover_click_rate }}
+- 平均播放时长：{{ post.avg_play_duration }}
+- 2s跳出率：{{ post.two_sec_bounce_rate }}
+- 5s完播率：{{ post.five_sec_completion_rate }}
+- 完播率：{{ post.completion_rate }}
+- 收藏率：{{ post.collect_rate }}
+- 转粉率：{{ post.follow_rate }}
+
+{% endfor %}
+
+---
+
+## AI 复盘结论
+
+{{ ai_summary }}
+
+---
+
+## 今日关键洞察
+
+{{ insights }}
+
+---
+
+## 明日推荐选题
+
+{{ next_topics }}
+
+---
+
+## 明日行动清单
+
+{{ next_actions }}

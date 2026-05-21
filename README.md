@@ -132,3 +132,4 @@ python -m src.main run-scheduler
 - 飞书写入失败：检查 `app_token`、`table_id`、字段名是否与代码映射一致。
 - AI 返回非 JSON：程序会尝试提取 JSON；仍失败时会保留原始文本。
 - `content_type`、`topic`、`hook` 丢失：确认飞书作品库字段名正确，且不要把人工值留空后覆盖。
+# douyin_vediodata_acquire
